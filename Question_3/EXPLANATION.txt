@@ -1,0 +1,34 @@
+QUESTION 3: STUDENT MARKS VALIDATOR
+====================================
+
+Script: validate_results.sh
+
+What it does:
+- Reads student marks from marks.txt file
+- Passing grade is 33 per subject
+- Shows students who failed in exactly 1 subject
+- Shows students who passed all 3 subjects
+
+How to use:
+bash validate_results.sh
+
+Format of marks.txt:
+RollNo, Name, Marks1, Marks2, Marks3
+
+Example result:
+Failed exactly ONE subject:
+- Asjun (25, 40, 35)
+- Neha (20, 50, 40)
+
+Passed ALL subjects:
+- Aarav
+- Rohan
+- Priya
+- Vikas
+- Anjali
+- Rahul
+
+Files in this folder:
+- validate_results.sh: Main script
+- marks.txt: Student data (CSV format)
+

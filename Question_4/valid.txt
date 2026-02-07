@@ -1,0 +1,9 @@
+alice@yahoo.com
+charlie123@gmail.com
+david@company.com
+emily456@outlook.com
+grace789@gmail.com
+jack123@hotmail.com
+john123@gmail.com
+mary@domain.com
+noah123@yahoo.com

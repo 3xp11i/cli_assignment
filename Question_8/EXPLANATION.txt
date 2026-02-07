@@ -1,0 +1,44 @@
+QUESTION 8: BACKGROUND FILE MOVER
+==================================
+
+Script: bg_move.sh
+
+What it does:
+- Takes directory path as input
+- Creates "backup" subfolder
+- Moves all files to backup folder
+- Uses background processes for faster moving
+- Shows PID of each background operation
+
+How to use:
+bash bg_move.sh <directory>
+
+Example:
+bash bg_move.sh test_move_dir
+
+What happens:
+1. Creates test_move_dir/backup/ folder
+2. Moves file1, file2, file3 to backup in background
+3. Shows PID of each process
+4. Waits for all to finish
+5. Shows completion message
+
+Before:
+test_move_dir/
+- file1.txt
+- file2.txt
+- file3.txt
+- file4.txt
+
+After:
+test_move_dir/
+- backup/
+  - file1.txt
+  - file2.txt
+  - file3.txt
+  - file4.txt
+
+Files in this folder:
+- bg_move.sh: Main script
+- test_move_dir/: Sample directory
+

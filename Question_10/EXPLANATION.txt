@@ -1,0 +1,62 @@
+QUESTION 10: SIGNAL HANDLING
+=============================
+
+Program: signal_handler.c
+
+What it does:
+- Parent process registers signal handlers
+- Creates 2 child processes
+- Child 1 sends SIGTERM after 5 seconds
+- Child 2 sends SIGINT after 10 seconds
+- Parent catches signals and exits gracefully
+
+Signals used:
+- SIGTERM: Termination request
+- SIGINT: Interrupt (Ctrl+C)
+
+How to compile:
+gcc -o signal_handler signal_handler.c
+
+How to run:
+./signal_handler
+
+Example output:
+[Parent] Process Started (PID: 1234)
+[Parent] Setting up signal handlers...
+[Child 1] Created with PID: 1235
+[Child 2] Created with PID: 1236
+[Parent] Waiting for signals...
+(after 5 seconds)
+[Child 1] Sending SIGTERM to parent
+[Parent] Received SIGTERM signal
+[Parent] Closing gracefully...
+[Parent] Parent exiting
+
+Key system calls:
+- signal(): Register signal handler
+- fork(): Create child process
+- kill(): Send signal to process
+- getpid()/getppid(): Get process IDs
+
+Files in this folder:
+- signal_handler.c: Source code
+- signal_handler: Compiled program
+
+- signal_handler (executable): Compiled program
+
+CONCEPTS DEMONSTRATED:
+- Signal handling with signal()
+- Parent-child process communication
+- Graceful shutdown patterns
+- Process lifecycle management
+- Inter-process communication using signals
+- Cross-platform C programming
+- Volatile variables for signal handlers
+- Conditional compilation
+
+SIGNAL HANDLER BEST PRACTICES:
+1. Keep handlers simple and fast
+2. Use volatile variables for signal flags
+3. Use signal-safe functions in handlers
+4. Always register handlers before critical operations
+5. Test signal handling thoroughly

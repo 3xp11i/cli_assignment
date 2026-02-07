@@ -1,0 +1,52 @@
+QUESTION 4: EMAIL CLEANER
+=========================
+
+Script: emailcleaner.sh
+
+What it does:
+- Reads email list from emails.txt
+- Checks if each email is valid format
+- Separates into valid.txt and invalid.txt
+- Removes duplicate valid emails
+
+Valid email format:
+- Must have letters or digits before @
+- Must have @ symbol
+- Domain with letters only
+- Must end with .com
+Examples:
+- Valid: alice123@gmail.com
+- Invalid: jane_doe@example.com (has underscore)
+- Invalid: bob@test.net (not .com)
+
+How to use:
+bash emailcleaner.sh
+
+Result:
+- Shows count of valid emails
+- Shows count of invalid emails
+- Creates/updates valid.txt and invalid.txt files
+
+Files in this folder:
+- emailcleaner.sh: Main script
+- emails.txt: Input file with mixed emails
+- valid.txt: Output (valid emails only)
+- invalid.txt: Output (invalid emails)
+
+EXPLANATION: Each invalid email was correctly identified for violating at least one rule.
+Violations include: underscores (not allowed), incorrect domain format, or missing .com extension.
+
+FILES INCLUDED:
+- emailcleaner.sh: Main email validation and cleaning script
+- emails.txt: Input file with 20 sample emails (mixed valid/invalid)
+- valid.txt: Output file with 9 unique valid emails
+- invalid.txt: Output file with 9 invalid emails
+
+CONCEPTS DEMONSTRATED:
+- Regular expression pattern matching
+- File processing with while-read loops
+- Text filtering and validation
+- Duplicate removal with sort -u
+- File output redirection
+- String trimming with xargs
+- Pattern-based categorization

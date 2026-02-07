@@ -1,0 +1,31 @@
+QUESTION 2: LOG ANALYZER
+========================
+
+Script: log_analyzer.sh
+
+What it does:
+- Reads a log file (format: YYYY-MM-DD HH:MM:SS LEVEL MESSAGE)
+- Counts total entries and entries by level (INFO, WARNING, ERROR)
+- Finds the most recent ERROR
+- Creates a report file named logsummary_<date>.txt
+
+How to use:
+bash log_analyzer.sh <logfile>
+
+Example run:
+bash log_analyzer.sh sample.log
+
+Result:
+- Total: 10 entries
+- INFO: 3, WARNING: 3, ERROR: 4
+- Most recent error shown
+- Report saved as logsummary_20260205.txt
+
+Files in this folder:
+- log_analyzer.sh: Main script
+- sample.log: Test log file
+- logsummary_20260205.txt: Generated report
+
+Log format required:
+2025-01-12 10:16:01 ERROR Disk not found
+

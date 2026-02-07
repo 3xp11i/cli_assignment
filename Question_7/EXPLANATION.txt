@@ -1,0 +1,35 @@
+QUESTION 7: WORD PATTERN CLASSIFIER
+====================================
+
+Script: patterns.sh
+
+What it does:
+- Reads words from input.txt
+- Sorts words based on letters
+- Creates 3 output files:
+  1. vowels.txt - words with only vowels
+  2. consonants.txt - words with only consonants
+  3. mixed.txt - words with both vowels and consonants
+
+How to use:
+bash patterns.sh
+
+Categories created:
+
+VOWELS ONLY: 
+Words like 'a', 'i', 'aeiou' (no consonants)
+
+CONSONANTS ONLY:
+Words like 'rhythm' (no vowels)
+
+MIXED:
+Words with both letters (most words)
+Examples: the, quick, brown, fox
+
+Files in this folder:
+- patterns.sh: Main script
+- input.txt: Sample text
+- vowels.txt: Output
+- consonants.txt: Output
+- mixed.txt: Output
+

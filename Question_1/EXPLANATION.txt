@@ -1,0 +1,29 @@
+QUESTION 1: FILE/DIRECTORY ANALYZER
+====================================
+
+Script: analyze.sh
+
+What it does:
+- Takes one path as input
+- Shows file stats (lines, words, characters) if it's a file
+- Shows file count if it's a directory
+- Shows error if path doesn't exist
+
+How to use:
+bash analyze.sh <path>
+
+Test examples:
+1. File: bash analyze.sh test_file.txt
+   Result: Shows line, word, and character count
+
+2. Directory: bash analyze.sh test_dir
+   Result: Shows total files and .txt file count
+
+3. Missing file: bash analyze.sh nonexistent
+   Result: Error message
+
+Files in this folder:
+- analyze.sh: Main script
+- test_file.txt: Test file
+- test_dir/: Test folder with sample files
+

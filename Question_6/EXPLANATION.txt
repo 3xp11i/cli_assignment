@@ -1,0 +1,33 @@
+QUESTION 6: TEXT METRICS ANALYZER
+==================================
+
+Script: metrics.sh
+
+What it does:
+- Reads text from input.txt
+- Finds longest word and its length
+- Finds shortest word and its length
+- Calculates average word length
+- Counts total unique words
+- Counts total words
+
+How to use:
+bash metrics.sh
+
+Example result:
+- Longest word: 'write' (5 chars)
+- Shortest word: 'a' (1 char)
+- Average length: 5.11 chars
+- Unique words: 46
+- Total words: 60
+
+Process:
+1. Converts text to lowercase
+2. Extracts each word separately
+3. Removes empty lines
+4. Calculates statistics
+
+Files in this folder:
+- metrics.sh: Main script
+- input.txt: Sample text file
+

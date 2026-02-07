@@ -1,0 +1,9 @@
+jane_doe@example.com
+bob@test.net
+invalid.email.com
+@gmail.com
+frank_smith@mail.org
+henry@test
+iris@invalid
+kate_wilson@email.com
+liam@test.co.uk

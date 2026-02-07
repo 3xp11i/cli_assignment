@@ -1,0 +1,33 @@
+QUESTION 5: DIRECTORY COMPARISON
+=================================
+
+Script: sync.sh
+
+What it does:
+- Compares two directories
+- Shows files only in first directory
+- Shows files only in second directory
+- Shows if common files are same or different
+- Does NOT modify any files
+
+How to use:
+bash sync.sh <dir1> <dir2>
+
+Example result:
+bash sync.sh dirA dirB
+
+Files only in dirA:
+- unique_a.txt
+
+Files only in dirB:
+- unique_b.txt
+
+Common files:
+- file1.txt - DIFFERENT
+- file2.txt - IDENTICAL
+
+Files in this folder:
+- sync.sh: Main script
+- dirA/: Sample directory
+- dirB/: Sample directory
+

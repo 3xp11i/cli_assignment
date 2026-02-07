@@ -1,0 +1,40 @@
+QUESTION 9: ZOMBIE PROCESS PREVENTION
+======================================
+
+Program: zombie_prevention.c
+
+What it does:
+- Creates 3 child processes
+- Shows how parent stops zombie processes
+- Uses wait() to clean up after each child
+
+What is a zombie process?
+- A dead process that parent hasn't cleaned up yet
+- Takes space in process table
+
+Solution: Use wait()
+- Parent waits for each child to finish
+- Cleans up the process table entry
+- No zombie left behind
+
+How to compile:
+gcc -o zombie_prevention zombie_prevention.c
+
+How to run:
+./zombie_prevention
+
+Output will show:
+- Parent process starts
+- Creates 3 children
+- Cleans up each one
+- All done, no zombies!
+
+Key concepts:
+- fork() creates child process
+- wait() cleans up child process
+- Parent must wait for children to prevent zombies
+
+Files in this folder:
+- zombie_prevention.c: Source code
+- zombie_prevention: Compiled program
+

@@ -1,0 +1,4 @@
+The quick brown fox jumps over the lazy dog. The dog was very lazy and did not want to play.
+Shell scripting is a powerful tool for system administration. System administrators often write
+scripts to automate repetitive tasks. Automation reduces errors and saves time. A good script is
+easy to understand and maintain. Understanding the requirements is crucial for success.

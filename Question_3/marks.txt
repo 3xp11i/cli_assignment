@@ -1,0 +1,11 @@
+RollNo,Name,Marks1,Marks2,Marks3
+101,Aarav,50,45,40
+102,Rohan,30,25,40
+103,Priya,55,60,50
+104,Neha,25,40,35
+105,Aisha,45,50,55
+106,Vikas,28,30,32
+107,Anjali,70,75,80
+108,Arjun,40,35,45
+109,Simran,20,50,40
+110,Rahul,60,65,70
